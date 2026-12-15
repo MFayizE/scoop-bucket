@@ -3,7 +3,7 @@
   "license": "GPL-3.0-or-later",
   "description": "Free, open-source video downloader for YouTube and 2000+ other sites, with a built-in browser for sites that need a sign-in.",
   "url": "https://github.com/MFayizE/Creelbox/releases/download/v1.0.0/Creelbox-win-x64-Portable.exe",
-  "hash": "sha256:e184f14209e60f2a2316d59a348a8bac4e817eb9d68b221561d6322d3abe40d5",
+  "hash": "sha256:251caddf18cd9d2589f1eba5b204702acaa5a166a53ab5cb32dae31d79b754b0",
   "bin": "Creelbox-win-x64-Portable.exe",
   "shortcuts": [
     [
